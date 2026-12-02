@@ -1,6 +1,6 @@
 [versions]
 
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 kotlin-serialization = "1.11.0"
 
 plagubot = "14.0.0"
