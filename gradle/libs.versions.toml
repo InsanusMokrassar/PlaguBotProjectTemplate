@@ -10,7 +10,7 @@ dokka = "2.2.0"
 
 ksp = "2.3.12"
 
-microutils = "0.32.0"
+microutils = "0.34.0-branch_0.34.0-build2008"
 
 dexcount = "4.0.0"
 junit_version = "4.13.2"
